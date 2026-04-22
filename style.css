@@ -1,0 +1,89 @@
+:root {
+    --bg-color: #f4f7f6;
+    --todo-color: #ffadad;
+    --doing-color: #ffd6a5;
+    --done-color: #caffbf;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    margin: 20px;
+    text-align: center;
+}
+
+#taskInput {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #5c67f2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.board {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.column {
+    background-color: #ebecf0;
+    width: 300px;
+    min-height: 400px;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.column h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.task-list {
+    min-height: 350px;
+}
+
+.task-card {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    cursor: grab;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background: #ff5e5e;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Column Specific Colors */
+#to-do { border-top: 5px solid var(--todo-color); }
+#doing { border-top: 5px solid var(--doing-color); }
+#done { border-top: 5px solid var(--done-color); }

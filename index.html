@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board | Syntecxhub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Kanban Board</h1>
+        <div class="add-container">
+            <input type="text" id="taskInput" placeholder="Enter a new task...">
+            <button onclick="addTask()">+ Add Task</button>
+        </div>
+    </div>
+
+    <div class="board">
+        <div class="column" id="to-do" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <h3>To-Do</h3>
+            <div class="task-list"></div>
+        </div>
+
+        <div class="column" id="doing" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <h3>Doing</h3>
+            <div class="task-list"></div>
+        </div>
+
+        <div class="column" id="done" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <h3>Done</h3>
+            <div class="task-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
